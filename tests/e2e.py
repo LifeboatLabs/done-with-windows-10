@@ -55,16 +55,29 @@ def answer(page, w11, esu, uses):
 # ------------------------------------------------ static checks on the HTML
 class Collect(HTMLParser):
     def __init__(self):
-        super().__init__(); self.ids = set(); self.hrefs = []
+        super().__init__(); self.ids = set(); self.hrefs = []; self.guides = []; self.index_links = []; self.in_index = False; self.meta = {}
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if 'id' in a: self.ids.add(a['id'])
-        if tag == 'a' and 'href' in a: self.hrefs.append(a['href'])
+        if tag == 'a' and 'href' in a:
+            self.hrefs.append(a['href'])
+            if self.in_index: self.index_links.append(a['href'])
+        if tag == 'nav' and 'guide-index' in (a.get('class') or ''): self.in_index = True
+        if tag == 'article' and 'guide' in (a.get('class') or '').split(): self.guides.append(a.get('id'))
+        if tag == 'meta' and (a.get('property') or a.get('name')): self.meta[a.get('property') or a.get('name')] = a.get('content', '')
+    def handle_endtag(self, tag):
+        if tag == 'nav': self.in_index = False
 
 html = open(os.path.join(SITE, 'index.html'), encoding='utf-8').read()
 c = Collect(); c.feed(html)
 missing = [h for h in c.hrefs if h.startswith('#') and h[1:] not in c.ids]
 check('A every link to a part of the page has somewhere to go', not missing, missing)
+unlisted = [g for g in c.guides if '#' + g not in c.index_links]
+check('A the list of guides links to every guide', c.guides and not unlisted, unlisted)
+og = c.meta.get('og:image', '')
+check('A the share picture is on the site and is 1200 by 630',
+      og == 'https://lifeboatlabs.github.io/done-with-windows-10/og-image.png'
+      and open(os.path.join(SITE, 'og-image.png'), 'rb').read()[16:24] == (1200).to_bytes(4, 'big') + (630).to_bytes(4, 'big'), og)
 outside = [h for h in c.hrefs if not h.startswith('#') and h not in ('./',)]
 check('A every outside link is https', all(h.startswith('https://') for h in outside), [h for h in outside if not h.startswith('https://')])
 check('A the page allows no connections at all', "connect-src 'none'" in html and "default-src 'none'" in html)
