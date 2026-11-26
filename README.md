@@ -6,6 +6,8 @@ A free, plain-English guide for anyone with a Windows 10 computer. Answer three 
 
 **Use it here: https://lifeboatlabs.github.io/done-with-windows-10/**
 
+![The check in action: three questions, then a plan to follow in order, with a guide for each step](.github/demo.gif)
+
 ## Why this exists
 
 - Around a billion PCs were still running Windows 10 at the end of 2025, and hundreds of millions of them can't meet Windows 11's requirements.
