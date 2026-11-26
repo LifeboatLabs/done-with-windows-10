@@ -58,6 +58,8 @@ It's a static page with no build step and no dependencies: `index.html`, `styles
 
 This project was built with help from Claude, an AI made by Anthropic. Every instruction was checked against the official sources above.
 
+For new tools and updates, follow [Lifeboat Labs on X](https://x.com/Lifeboat_labs).
+
 If it helped you, you can [leave a tip](https://lifeboatlabs.github.io/tip/). It's never required.
 
 Not affiliated with Microsoft, Google or Linux Mint. MIT licensed. The typeface is [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), made by the Braille Institute for readers with low vision, used under the SIL Open Font License (see `FONT-LICENSE.txt`).
