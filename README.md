@@ -58,7 +58,7 @@ It's a static page with no build step and no dependencies: `index.html`, `styles
 
 This project was built with help from Claude, an AI made by Anthropic. Every instruction was checked against the official sources above.
 
-For new tools and updates, follow [Lifeboat Labs on X](https://x.com/Lifeboat_labs).
+For new tools and updates, follow Lifeboat Labs on [X](https://x.com/Lifeboat_labs) or [Reddit](https://www.reddit.com/user/Natural_Ad5072/).
 
 If it helped you, you can [leave a tip](https://lifeboatlabs.github.io/tip/). It's never required.
 
