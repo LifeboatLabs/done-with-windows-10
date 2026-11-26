@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="color-scheme" content="light">
+  <title>Done With Windows 10: keep your PC safe without buying a new one</title>
+  <meta name="description" content="Security updates for Windows 10 home PCs end on 12 October 2027. Answer three questions and get a free, plain-English plan: Windows 11, ChromeOS Flex, Linux Mint, or the free extra year of updates.">
+  <meta property="og:title" content="Done With Windows 10">
+  <meta property="og:description" content="Windows 10 is ending. Your PC doesn't have to. Free, plain-English help to keep it safe without buying a new one.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lifeboatlabs.github.io/done-with-windows-10/">
+  <link rel="canonical" href="https://lifeboatlabs.github.io/done-with-windows-10/">
+  <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="core.js?v=1" defer></script>
+  <script src="app.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10"/><path class="mark-screen" d="M15 17h34v23H15z"/><path class="mark-base" d="M9 49h46"/><path class="mark-check" d="M24 29l5 5 11-11"/></svg>
+        <span>Done With Windows 10</span>
+      </a>
+      <nav class="header-links" aria-label="Project">
+        <a href="#guides">The guides</a>
+        <a href="https://github.com/LifeboatLabs/done-with-windows-10">Source code</a>
+        <a href="https://lifeboatlabs.github.io/tip/">Leave a tip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <section class="sign" aria-labelledby="sign-title">
+      <svg class="sign-pictogram" viewBox="0 0 120 120" aria-hidden="true"><path class="pict-screen" d="M24 22h72v50H24z"/><path class="pict-base" d="M10 92h100"/><path class="pict-check" d="M43 47l12 12 23-23"/></svg>
+      <div>
+        <p class="sign-lead">Free help from Lifeboat Labs</p>
+        <h1 id="sign-title"><span>Windows 10 is ending.</span> <span>Your PC doesn&rsquo;t have to.</span></h1>
+        <p class="sign-text">Most Windows 10 computers have years left in them. Answer three questions and get a free, plain-English plan to keep yours safe, without buying a new one.</p>
+        <div class="sign-actions">
+          <a class="btn btn-sign" href="#check">Start the check</a>
+          <a class="btn btn-sign-quiet" href="#guides">Go straight to the guides</a>
+        </div>
+        <p class="sign-small">No sign-in and no tracking. Your answers never leave this page.</p>
+      </div>
+    </section>
+
+    <section class="deadline" aria-labelledby="deadline-title">
+      <h2 id="deadline-title">Security updates for Windows 10 home PCs end on 12&nbsp;October&nbsp;2027</h2>
+      <p id="deadline-text">That&rsquo;s <strong id="days-left">less than a year</strong> from today. Until then, PCs signed up for Microsoft&rsquo;s free extra year of updates stay protected.</p>
+      <p class="deadline-stop">Not signed up? Your PC hasn&rsquo;t had a security fix since 14&nbsp;October&nbsp;2025. <a href="#extra-year">Here&rsquo;s how to sign up for free</a>.</p>
+    </section>
+
+    <section id="check" class="check" aria-labelledby="check-title" tabindex="-1">
+      <div class="check-head">
+        <h2 id="check-title">What should I do with my PC?</h2>
+        <p id="check-progress" class="check-progress" aria-live="polite">Question 1 of 3</p>
+      </div>
+      <p id="computer-note" class="computer-note" hidden></p>
+      <noscript><p class="computer-note">The check needs JavaScript turned on. The guides below work without it.</p></noscript>
+
+      <form id="check-form" novalidate>
+        <fieldset id="q-w11" class="question">
+          <legend tabindex="-1">What does Windows Update say about Windows&nbsp;11?</legend>
+          <p class="hint">On the Windows 10 PC, click <strong>Start</strong>, then <strong>Settings</strong> (the gear), then <strong>Update &amp; Security</strong>. Look on the right of the Windows Update page.</p>
+          <label class="choice"><input type="radio" name="w11" value="ready"><span><strong>Windows 11 is ready</strong><span class="choice-note">There&rsquo;s a Download and install button.</span></span></label>
+          <label class="choice"><input type="radio" name="w11" value="wait"><span><strong>My PC meets the requirements, but it&rsquo;s not ready yet</strong><span class="choice-note">It says the timing can vary.</span></span></label>
+          <label class="choice"><input type="radio" name="w11" value="no"><span><strong>This PC doesn&rsquo;t meet the requirements</strong><span class="choice-note">It might mention the PC Health Check app.</span></span></label>
+          <label class="choice"><input type="radio" name="w11" value="unknown"><span><strong>I can&rsquo;t see anything about Windows 11, or I&rsquo;m not sure</strong></span></label>
+          <div class="question-actions"><button class="btn btn-go" type="submit">Next</button></div>
+        </fieldset>
+
+        <fieldset id="q-esu" class="question" hidden>
+          <legend tabindex="-1">On the same page, what does it say about Extended Security Updates?</legend>
+          <p class="hint">It&rsquo;s usually in its own box near the top.</p>
+          <label class="choice"><input type="radio" name="esu" value="enrolled"><span><strong>My PC is enrolled</strong><span class="choice-note">Or it says I&rsquo;m getting the updates.</span></span></label>
+          <label class="choice"><input type="radio" name="esu" value="enrol"><span><strong>There&rsquo;s an Enrol now link</strong><span class="choice-note">Spelled Enroll now in American English.</span></span></label>
+          <label class="choice"><input type="radio" name="esu" value="none"><span><strong>There&rsquo;s nothing about it, or I&rsquo;m not sure</strong></span></label>
+          <div class="question-actions"><button class="btn btn-quiet" type="button" data-back>Back</button><button class="btn btn-go" type="submit">Next</button></div>
+        </fieldset>
+
+        <fieldset id="q-use" class="question" hidden>
+          <legend tabindex="-1">What do you use this PC for?</legend>
+          <p class="hint">Tick everything that applies.</p>
+          <label class="choice"><input type="checkbox" name="use" value="web"><span><strong>The web</strong><span class="choice-note">Email, shopping, banking, YouTube, Netflix.</span></span></label>
+          <label class="choice"><input type="checkbox" name="use" value="docs"><span><strong>Letters, documents or spreadsheets</strong></span></label>
+          <label class="choice"><input type="checkbox" name="use" value="media"><span><strong>Photos and music</strong></span></label>
+          <label class="choice"><input type="checkbox" name="use" value="games"><span><strong>Games</strong></span></label>
+          <label class="choice"><input type="checkbox" name="use" value="winonly"><span><strong>A program that only works on Windows</strong><span class="choice-note">For example work or accounts software, or the app for a printer or gadget.</span></span></label>
+          <div class="question-actions"><button class="btn btn-quiet" type="button" data-back>Back</button><button class="btn btn-go" type="submit">Show my plan</button></div>
+        </fieldset>
+        <p id="check-error" class="check-error" role="alert"></p>
+      </form>
+
+      <div id="plan" class="plan" tabindex="-1" aria-labelledby="plan-title" hidden>
+        <p class="plan-label">Your plan</p>
+        <h3 id="plan-title" class="plan-title"></h3>
+        <ol id="plan-steps" class="plan-steps"></ol>
+        <ul id="plan-notes" class="plan-notes" hidden></ul>
+        <div class="plan-actions">
+          <button id="plan-copy" class="btn btn-go" type="button">Copy a link to this plan</button>
+          <button id="plan-restart" class="btn btn-quiet" type="button">Start again</button>
+        </div>
+        <label class="visually-hidden" for="plan-link">Link to this plan</label>
+        <input id="plan-link" class="plan-link" type="text" readonly hidden>
+        <p id="plan-copy-status" class="plan-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="options-title">
+      <h2 id="options-title">Your options at a glance</h2>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="options-title">
+        <table class="options">
+          <thead>
+            <tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col">Windows 11</th><th scope="col">ChromeOS Flex</th><th scope="col">Linux Mint</th><th scope="col">The extra year of Windows&nbsp;10</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Cost</th><td>Free</td><td>Free</td><td>Free</td><td>Free for most people</td></tr>
+            <tr><th scope="row">Best for</th><td>PCs that can run it</td><td>The web, email and video</td><td>Everyday use, documents, photos, many games</td><td>Buying time until 12&nbsp;October&nbsp;2027</td></tr>
+            <tr><th scope="row">Your Windows programs</th><td>Keep working</td><td>Won&rsquo;t run</td><td>Most won&rsquo;t run</td><td>Keep working</td></tr>
+            <tr><th scope="row">Your files</th><td>Stay where they are</td><td>Erased, so back up first</td><td>Kept, if you install it alongside Windows</td><td>Stay where they are</td></tr>
+            <tr><th scope="row">Going back</th><td>Possible for 10 days</td><td>Not easy</td><td>Yes, if you kept Windows</td><td>Nothing to undo</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="guides" class="block guides" aria-labelledby="guides-title" tabindex="-1">
+      <h2 id="guides-title">The guides</h2>
+      <p class="muted">Every step here was checked against Microsoft&rsquo;s, Google&rsquo;s and Linux Mint&rsquo;s own instructions on 26&nbsp;November&nbsp;2026. If something has changed, <a href="https://github.com/LifeboatLabs/done-with-windows-10/issues">please tell us</a>.</p>
+      <nav class="guide-index" aria-label="The guides">
+        <ul>
+          <li><a href="#back-up">Back up your files</a></li>
+          <li><a href="#extra-year">Get the extra year of updates</a></li>
+          <li><a href="#windows-11">Upgrade to Windows 11</a></li>
+          <li><a href="#chromeos-flex">Try ChromeOS Flex</a></li>
+          <li><a href="#linux-mint">Try Linux Mint</a></li>
+          <li><a href="#usb-start">Start from a USB stick</a></li>
+        </ul>
+      </nav>
+
+      <article id="back-up" class="guide" tabindex="-1">
+        <h3>Back up your files first</h3>
+        <p>Upgrading to Windows 11 keeps your files. Installing ChromeOS Flex erases them, and so does Linux Mint if you choose to replace Windows. So start with a copy. You need a USB stick or external drive with enough space.</p>
+        <ol class="steps">
+          <li>Plug in your USB stick or external drive.</li>
+          <li>Open <strong>File Explorer</strong> (the yellow folder on the taskbar) and click <strong>This PC</strong> on the left.</li>
+          <li>Hold down the <strong>Ctrl</strong> key and click each of these folders: Desktop, Documents, Downloads, Music, Pictures and Videos.</li>
+          <li>Right-click one of them and choose <strong>Copy</strong>.</li>
+          <li>Click your drive in the list on the left, right-click an empty space and choose <strong>Paste</strong>. A big photo collection can take a while.</li>
+          <li>When it&rsquo;s finished, open a few files from the drive to check they work.</li>
+        </ol>
+        <p><strong>Bookmarks and passwords:</strong> sign in to your browser (Chrome, Edge or Firefox) and turn on sync. They come back when you sign in on your new system.</p>
+        <p><strong>Email:</strong> if you read your email on a website, like Gmail or Outlook.com, it&rsquo;s already saved online.</p>
+      </article>
+
+      <article id="extra-year" class="guide" tabindex="-1">
+        <h3>Get the free extra year of updates</h3>
+        <p>Microsoft&rsquo;s Extended Security Updates keep Windows 10 home PCs safe until 12&nbsp;October&nbsp;2027. It&rsquo;s free for most people and takes a few minutes. You don&rsquo;t need it if you&rsquo;re moving to Windows 11 now.</p>
+        <ol class="steps">
+          <li>Click <strong>Start</strong>, then <strong>Settings</strong> (the gear), then <strong>Update &amp; Security</strong>.</li>
+          <li>Click <strong>Check for updates</strong> and install everything it offers. Restart if it asks, then check again until there&rsquo;s nothing new.</li>
+          <li>Look for the Extended Security Updates box. If it says your PC is enrolled, you&rsquo;re done.</li>
+          <li>If it says <strong>Enrol now</strong> (or <strong>Enroll now</strong>), click it and sign in with a Microsoft account.</li>
+          <li>Choose a free option: back up your PC settings with Windows Backup, or use 1,000 Microsoft Rewards points. There&rsquo;s also a one-off payment if you&rsquo;d rather.</li>
+        </ol>
+        <h4>Can&rsquo;t see Enrol now?</h4>
+        <ul class="plain-list">
+          <li>Install all the updates first. Your PC needs Windows 10 version 22H2: to check, open <strong>Settings</strong>, then <strong>System</strong>, then <strong>About</strong>.</li>
+          <li>Sign in to Windows with a Microsoft account that&rsquo;s an administrator, not a child account.</li>
+          <li>One Microsoft account can cover up to 10 PCs.</li>
+        </ul>
+        <p><strong>Enrolled last year?</strong> You don&rsquo;t need to do anything. Your updates carry on until 12&nbsp;October&nbsp;2027.</p>
+        <p class="muted">These are security fixes only. Windows 10 won&rsquo;t get new features, and Microsoft no longer offers help with it.</p>
+        <p class="source">Source: <a href="https://www.microsoft.com/windows/extended-security-updates">Microsoft: Windows 10 Extended Security Updates</a></p>
+      </article>
+
+      <article id="windows-11" class="guide" tabindex="-1">
+        <h3>Upgrade to Windows 11</h3>
+        <p>If your PC can run Windows 11, this is the easiest option. It&rsquo;s free, and your files and programs stay where they are.</p>
+        <ol class="steps">
+          <li>Back up your files, just in case.</li>
+          <li>Plug the PC in. Click <strong>Start</strong>, then <strong>Settings</strong>, then <strong>Update &amp; Security</strong>.</li>
+          <li>If it says Windows 11 is ready, click <strong>Download and install</strong>. It can take an hour or two, and the PC restarts a few times.</li>
+          <li>If it says your PC meets the requirements but the upgrade isn&rsquo;t ready yet, you don&rsquo;t have to wait. Microsoft&rsquo;s <a href="https://www.microsoft.com/software-download/windows11">Windows 11 Installation Assistant</a> does the same upgrade now.</li>
+        </ol>
+        <p><strong>Not sure your PC can run it?</strong> Microsoft&rsquo;s free <a href="https://aka.ms/GetPCHealthCheckApp">PC Health Check app</a> tells you, and explains why if it can&rsquo;t.</p>
+        <p><strong>Changed your mind?</strong> For 10 days after upgrading, you can go back to Windows 10 from <strong>Settings</strong>, <strong>System</strong>, <strong>Recovery</strong>.</p>
+        <p class="source">Source: <a href="https://support.microsoft.com/windows/install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e">Microsoft: Ways to install Windows 11</a></p>
+      </article>
+
+      <article id="chromeos-flex" class="guide" tabindex="-1">
+        <h3>Try ChromeOS Flex</h3>
+        <p>ChromeOS Flex is Google&rsquo;s free system for older computers. It turns your PC into something like a Chromebook: simple, quick, and it keeps itself up to date. It&rsquo;s best if you mostly use the web.</p>
+        <ul class="plain-list">
+          <li>It can&rsquo;t run Windows programs, and it doesn&rsquo;t have the Play Store.</li>
+          <li>Installing it erases everything on the PC, so back up first.</li>
+          <li>Google only promises it works on the models in its <a href="https://support.google.com/chromeosflex/answer/11513094">certified models list</a>, though many others work too.</li>
+          <li>You need a USB stick of 8&nbsp;GB or more. Everything on it will be erased.</li>
+        </ul>
+        <ol class="steps">
+          <li>Look up your PC&rsquo;s exact model in the <a href="https://support.google.com/chromeosflex/answer/11513094">certified models list</a>. The model is usually on a sticker underneath or on the back.</li>
+          <li>On any computer with the Chrome browser, add <a href="https://chromewebstore.google.com/detail/chromebook-recovery-utili/pocpnlppkickgojjlmhdmidojbmbodfm">Chromebook Recovery Utility</a> from the Chrome Web Store.</li>
+          <li>Click the puzzle piece at the top right of Chrome and open Chromebook Recovery Utility. Click <strong>Get started</strong>, then <strong>Select a model from a list</strong>.</li>
+          <li>Choose <strong>Google ChromeOS Flex</strong>, then <strong>ChromeOS Flex</strong>, and click <strong>Continue</strong>. Plug in your USB stick, select it and click <strong>Create now</strong>.</li>
+          <li><a href="#usb-start">Start your old PC from the USB stick</a>.</li>
+          <li>Choose to try it first. Check that Wi-Fi, sound and the camera work, and visit a few websites. Nothing on the PC changes while you try it.</li>
+          <li>Happy with it? Start from the USB stick again and choose <strong>Install ChromeOS Flex</strong>. This erases the PC&rsquo;s drive.</li>
+          <li>Sign in with your Google account. If you used Chrome before, your bookmarks and passwords come back.</li>
+        </ol>
+        <p class="muted">Going back to Windows afterwards isn&rsquo;t easy, so take your time trying it first.</p>
+        <p class="source">Source: <a href="https://support.google.com/chromeosflex/answer/11552352">Google: ChromeOS Flex installation guide</a></p>
+      </article>
+
+      <article id="linux-mint" class="guide" tabindex="-1">
+        <h3>Try Linux Mint</h3>
+        <p>Linux Mint is a free system that looks and works a lot like Windows. It runs well on older PCs and comes with what most people need, including LibreOffice, which opens Word and Excel files.</p>
+        <ul class="plain-list">
+          <li>Most Windows programs won&rsquo;t run on it. Many Steam games do: check yours on <a href="https://www.protondb.com/">ProtonDB</a> first.</li>
+          <li>You can try it from a USB stick without changing anything, and you can keep Windows alongside it.</li>
+          <li>It needs 2&nbsp;GB of memory (4&nbsp;GB is better) and 20&nbsp;GB of space (100&nbsp;GB is better).</li>
+          <li>You need a USB stick of 8&nbsp;GB or more. Everything on it will be erased.</li>
+        </ul>
+        <ol class="steps">
+          <li>Back up your files.</li>
+          <li>Download Linux Mint from <a href="https://linuxmint.com/download.php">linuxmint.com</a>. Choose the <strong>Cinnamon Edition</strong>.</li>
+          <li>Download <a href="https://etcher.balena.io/">balenaEtcher</a>. It&rsquo;s the tool Linux Mint&rsquo;s own guide suggests on Windows.</li>
+          <li>Open balenaEtcher. Click <strong>Flash from file</strong> and pick the Linux Mint file, then <strong>Select target</strong> and pick your USB stick, then <strong>Flash</strong>.</li>
+          <li><a href="#usb-start">Start your PC from the USB stick</a>. Linux Mint opens without changing anything on your PC.</li>
+          <li>Try it: connect to Wi-Fi, play a video, print something.</li>
+          <li>Happy with it? Double-click <strong>Install Linux Mint</strong> on the desktop. When it asks how to install, you can keep Windows alongside it or replace Windows completely.</li>
+          <li>Copy your files back from your backup drive.</li>
+        </ol>
+        <p class="muted">If you kept Windows, you choose which one to use each time the PC starts. Linux Mint 22.3 gets updates until 2029, and the next version is due around Christmas 2026.</p>
+        <p class="source">Source: <a href="https://linuxmint-installation-guide.readthedocs.io/en/latest/">Linux Mint installation guide</a></p>
+      </article>
+
+      <article id="usb-start" class="guide" tabindex="-1">
+        <h3>Start your PC from a USB stick</h3>
+        <p>ChromeOS Flex and Linux Mint both start from a USB stick. This is the easiest way, from Windows 10:</p>
+        <ol class="steps">
+          <li>Plug in the USB stick.</li>
+          <li>Click <strong>Start</strong>, then <strong>Settings</strong>, then <strong>Update &amp; Security</strong>, then <strong>Recovery</strong>.</li>
+          <li>Under <strong>Advanced startup</strong>, click <strong>Restart now</strong>.</li>
+          <li>On the blue screen, choose <strong>Use a device</strong>, then pick your USB stick. It might be called USB or EFI USB Device.</li>
+        </ol>
+        <h4>No &ldquo;Use a device&rdquo;?</h4>
+        <p>Turn the PC off. Turn it on and straight away tap the boot menu key a few times. The key is often shown on screen as the PC starts. Common ones:</p>
+        <ul class="keys">
+          <li><strong>Dell</strong> F12</li>
+          <li><strong>HP</strong> Esc, then F9</li>
+          <li><strong>Lenovo</strong> F12</li>
+          <li><strong>Acer</strong> F12</li>
+          <li><strong>ASUS</strong> Esc or F8</li>
+          <li><strong>Microsoft Surface</strong> hold the volume-down button while you press power</li>
+        </ul>
+        <p class="muted">Google&rsquo;s certified models list shows the right key for many models.</p>
+      </article>
+
+      <article id="unsupported" class="guide" tabindex="-1">
+        <h3>What about Windows 11 on a PC that doesn&rsquo;t meet the requirements?</h3>
+        <p>You&rsquo;ll find tools that install Windows 11 on PCs that don&rsquo;t meet the requirements. It often works, but Microsoft doesn&rsquo;t support it: its own installation page says that if you&rsquo;ve done this, you should go back to Windows 10 straight away. Updates could stop at any time, so we don&rsquo;t recommend it if you just want a computer that keeps working.</p>
+        <p class="source">Source: <a href="https://support.microsoft.com/windows/install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e">Microsoft: Ways to install Windows 11</a></p>
+      </article>
+    </section>
+
+    <section class="block" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <details>
+        <summary>Is it safe to keep using Windows 10?</summary>
+        <p>Only with the extra year of updates, and only until 12 October 2027. Without it, your PC hasn&rsquo;t had a security fix since 14 October 2025, and that gets riskier every month, especially for banking and email.</p>
+      </details>
+      <details>
+        <summary>Do I need to buy a new computer?</summary>
+        <p>Usually not. If your PC can&rsquo;t run Windows 11, ChromeOS Flex or Linux Mint can keep it safe and useful for years, for free.</p>
+      </details>
+      <details>
+        <summary>Will I lose my files?</summary>
+        <p>Not if you back up first. Upgrading to Windows 11 keeps your files. Installing ChromeOS Flex erases the PC. Linux Mint can be installed alongside Windows, so everything stays.</p>
+      </details>
+      <details>
+        <summary>Is this from Microsoft or Google?</summary>
+        <p>No. Lifeboat Labs is independent and isn&rsquo;t paid by anyone. We only link to the official downloads from Microsoft, Google, Linux Mint and balenaEtcher.</p>
+      </details>
+      <details>
+        <summary>What does this page know about me?</summary>
+        <p>Nothing. There are no cookies, no analytics and no sign-in, and the page can&rsquo;t send anything anywhere. If you copy a link to your plan, your three answers are in the link itself, so only share it with people you choose.</p>
+      </details>
+      <details>
+        <summary>Can someone help me do it?</summary>
+        <p>Yes. If you know someone who&rsquo;s good with computers, copy the link to your plan and send it to them. They&rsquo;ll see exactly what you answered and what to do.</p>
+      </details>
+    </section>
+
+    <section class="block about" aria-labelledby="about-title">
+      <h2 id="about-title">Who made this</h2>
+      <p>Done With Windows 10 is made by <a href="https://lifeboatlabs.github.io/">Lifeboat Labs</a>: free, open-source tools for when the tech you rely on stops being supported. It was built with help from Claude, an AI made by Anthropic, and every instruction was checked against the official sources linked above.</p>
+      <p>Next, we&rsquo;re building a free app that checks your PC and backs up your files for you. <a href="https://github.com/LifeboatLabs/done-with-windows-10">Watch the project on GitHub</a> to hear when it&rsquo;s ready.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-links">
+        <a href="https://lifeboatlabs.github.io/">Lifeboat Labs</a>
+        <a href="https://github.com/LifeboatLabs/done-with-windows-10">Source code</a>
+        <a href="https://lifeboatlabs.github.io/tip/">Leave a tip</a>
+      </p>
+      <p>Not affiliated with Microsoft, Google or Linux Mint. Facts last checked on 26&nbsp;November&nbsp;2026.</p>
+    </div>
+  </footer>
+</body>
+</html>
