@@ -58,4 +58,4 @@ This project was built with help from Claude, an AI made by Anthropic. Every ins
 
 If it helped you, you can [leave a tip](https://lifeboatlabs.github.io/tip/). It's never required.
 
-Not affiliated with Microsoft, Google or Linux Mint. MIT licensed. Fira Sans is used under the SIL Open Font License (see `FONT-LICENSE.txt`).
+Not affiliated with Microsoft, Google or Linux Mint. MIT licensed. The typeface is [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), made by the Braille Institute for readers with low vision, used under the SIL Open Font License (see `FONT-LICENSE.txt`).

@@ -23,7 +23,7 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="./">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10"/><path class="mark-screen" d="M15 17h34v23H15z"/><path class="mark-base" d="M9 49h46"/><path class="mark-check" d="M24 29l5 5 11-11"/></svg>
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 14h40v28H12z"/><path d="M5 51h54"/><path d="M23 28l6 6 12-12"/></svg>
         <span>Done With Windows 10</span>
       </a>
       <nav class="header-links" aria-label="Project">
@@ -36,27 +36,19 @@
 
   <main id="main" class="wrap">
 
-    <section class="sign" aria-labelledby="sign-title">
-      <svg class="sign-pictogram" viewBox="0 0 120 120" aria-hidden="true"><path class="pict-screen" d="M24 22h72v50H24z"/><path class="pict-base" d="M10 92h100"/><path class="pict-check" d="M43 47l12 12 23-23"/></svg>
-      <div>
-        <p class="sign-lead">Free help from Lifeboat Labs</p>
-        <h1 id="sign-title"><span>Windows 10 is ending.</span> <span>Your PC doesn&rsquo;t have to.</span></h1>
-        <p class="sign-text">Most Windows 10 computers have years left in them. Answer three questions and get a free, plain-English plan to keep yours safe, without buying a new one.</p>
-        <div class="sign-actions">
-          <a class="btn btn-sign" href="#check">Start the check</a>
-          <a class="btn btn-sign-quiet" href="#guides">Go straight to the guides</a>
-        </div>
-        <p class="sign-small">No sign-in and no tracking. Your answers never leave this page.</p>
+    <section class="sheet hero" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span>Windows 10 is ending.</span> <span>Your PC doesn&rsquo;t have to.</span></h1>
+      <p class="lede">Most Windows 10 computers have years left in them. Answer three questions and get a free, plain-English plan to keep yours safe, without buying a new one.</p>
+      <p id="deadline-line" class="deadline-line">Security updates for Windows 10 home PCs end on <mark>12&nbsp;October&nbsp;2027</mark>. That&rsquo;s <span id="days-left" class="circled">less than a year</span> from today.</p>
+      <p id="not-signed-up" class="red-note">Not signed up for the free extra year? Your PC hasn&rsquo;t had a security fix since 14&nbsp;October&nbsp;2025. <a href="#extra-year">Here&rsquo;s how to sign up</a>.</p>
+      <div class="hero-actions">
+        <a class="btn btn-pen" href="#check">Start the check</a>
+        <a class="btn btn-outline" href="#guides">Go straight to the guides</a>
       </div>
+      <p class="fine-print">Free, from Lifeboat Labs. No sign-in and no tracking: your answers never leave this page.</p>
     </section>
 
-    <section class="deadline" aria-labelledby="deadline-title">
-      <h2 id="deadline-title">Security updates for Windows 10 home PCs end on 12&nbsp;October&nbsp;2027</h2>
-      <p id="deadline-text">That&rsquo;s <strong id="days-left">less than a year</strong> from today. Until then, PCs signed up for Microsoft&rsquo;s free extra year of updates stay protected.</p>
-      <p class="deadline-stop">Not signed up? Your PC hasn&rsquo;t had a security fix since 14&nbsp;October&nbsp;2025. <a href="#extra-year">Here&rsquo;s how to sign up for free</a>.</p>
-    </section>
-
-    <section id="check" class="check" aria-labelledby="check-title" tabindex="-1">
+    <section id="check" class="sheet worksheet" aria-labelledby="check-title" tabindex="-1">
       <div class="check-head">
         <h2 id="check-title">What should I do with my PC?</h2>
         <p id="check-progress" class="check-progress" aria-live="polite">Question 1 of 3</p>
@@ -66,45 +58,45 @@
 
       <form id="check-form" novalidate>
         <fieldset id="q-w11" class="question">
-          <legend tabindex="-1">What does Windows Update say about Windows&nbsp;11?</legend>
+          <legend tabindex="-1" data-n="1">What does Windows Update say about Windows&nbsp;11?</legend>
           <p class="hint">On the Windows 10 PC, click <strong>Start</strong>, then <strong>Settings</strong> (the gear), then <strong>Update &amp; Security</strong>. Look on the right of the Windows Update page.</p>
           <label class="choice"><input type="radio" name="w11" value="ready"><span><strong>Windows 11 is ready</strong><span class="choice-note">There&rsquo;s a Download and install button.</span></span></label>
           <label class="choice"><input type="radio" name="w11" value="wait"><span><strong>My PC meets the requirements, but it&rsquo;s not ready yet</strong><span class="choice-note">It says the timing can vary.</span></span></label>
           <label class="choice"><input type="radio" name="w11" value="no"><span><strong>This PC doesn&rsquo;t meet the requirements</strong><span class="choice-note">It might mention the PC Health Check app.</span></span></label>
           <label class="choice"><input type="radio" name="w11" value="unknown"><span><strong>I can&rsquo;t see anything about Windows 11, or I&rsquo;m not sure</strong></span></label>
-          <div class="question-actions"><button class="btn btn-go" type="submit">Next</button></div>
+          <div class="question-actions"><button class="btn btn-pen" type="submit">Next</button></div>
         </fieldset>
 
         <fieldset id="q-esu" class="question" hidden>
-          <legend tabindex="-1">On the same page, what does it say about Extended Security Updates?</legend>
+          <legend tabindex="-1" data-n="2">On the same page, what does it say about Extended Security Updates?</legend>
           <p class="hint">It&rsquo;s usually in its own box near the top.</p>
           <label class="choice"><input type="radio" name="esu" value="enrolled"><span><strong>My PC is enrolled</strong><span class="choice-note">Or it says I&rsquo;m getting the updates.</span></span></label>
           <label class="choice"><input type="radio" name="esu" value="enrol"><span><strong>There&rsquo;s an Enrol now link</strong><span class="choice-note">Spelled Enroll now in American English.</span></span></label>
           <label class="choice"><input type="radio" name="esu" value="none"><span><strong>There&rsquo;s nothing about it, or I&rsquo;m not sure</strong></span></label>
-          <div class="question-actions"><button class="btn btn-quiet" type="button" data-back>Back</button><button class="btn btn-go" type="submit">Next</button></div>
+          <div class="question-actions"><button class="btn btn-outline" type="button" data-back>Back</button><button class="btn btn-pen" type="submit">Next</button></div>
         </fieldset>
 
         <fieldset id="q-use" class="question" hidden>
-          <legend tabindex="-1">What do you use this PC for?</legend>
+          <legend tabindex="-1" data-n="3">What do you use this PC for?</legend>
           <p class="hint">Tick everything that applies.</p>
           <label class="choice"><input type="checkbox" name="use" value="web"><span><strong>The web</strong><span class="choice-note">Email, shopping, banking, YouTube, Netflix.</span></span></label>
           <label class="choice"><input type="checkbox" name="use" value="docs"><span><strong>Letters, documents or spreadsheets</strong></span></label>
           <label class="choice"><input type="checkbox" name="use" value="media"><span><strong>Photos and music</strong></span></label>
           <label class="choice"><input type="checkbox" name="use" value="games"><span><strong>Games</strong></span></label>
           <label class="choice"><input type="checkbox" name="use" value="winonly"><span><strong>A program that only works on Windows</strong><span class="choice-note">For example work or accounts software, or the app for a printer or gadget.</span></span></label>
-          <div class="question-actions"><button class="btn btn-quiet" type="button" data-back>Back</button><button class="btn btn-go" type="submit">Show my plan</button></div>
+          <div class="question-actions"><button class="btn btn-outline" type="button" data-back>Back</button><button class="btn btn-pen" type="submit">Show my plan</button></div>
         </fieldset>
         <p id="check-error" class="check-error" role="alert"></p>
       </form>
 
       <div id="plan" class="plan" tabindex="-1" aria-labelledby="plan-title" hidden>
-        <p class="plan-label">Your plan</p>
         <h3 id="plan-title" class="plan-title"></h3>
+        <p class="plan-intro">Do these in order:</p>
         <ol id="plan-steps" class="plan-steps"></ol>
         <ul id="plan-notes" class="plan-notes" hidden></ul>
         <div class="plan-actions">
-          <button id="plan-copy" class="btn btn-go" type="button">Copy a link to this plan</button>
-          <button id="plan-restart" class="btn btn-quiet" type="button">Start again</button>
+          <button id="plan-copy" class="btn btn-pen" type="button">Copy a link to this plan</button>
+          <button id="plan-restart" class="btn btn-outline" type="button">Start again</button>
         </div>
         <label class="visually-hidden" for="plan-link">Link to this plan</label>
         <input id="plan-link" class="plan-link" type="text" readonly hidden>

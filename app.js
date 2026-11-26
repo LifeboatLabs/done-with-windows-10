@@ -21,8 +21,8 @@
     if (n > 0) {
       el.textContent = plural(n, 'day');
     } else {
-      $('deadline-title').textContent = 'Security updates for Windows 10 home PCs ended on 12 October 2027';
-      $('deadline-text').textContent = 'Windows 10 PCs no longer get security fixes. Moving to Windows 11, ChromeOS Flex or Linux Mint keeps your PC safe to use.';
+      $('deadline-line').textContent = 'Security updates for Windows 10 home PCs ended on 12 October 2027. Moving to Windows 11, ChromeOS Flex or Linux Mint keeps your PC safe to use.';
+      $('not-signed-up').hidden = true;
     }
   }
 

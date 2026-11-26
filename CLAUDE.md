@@ -10,8 +10,10 @@ Part of Lifeboat Labs (https://lifeboatlabs.github.io), same family as Done With
   never talks to anything. Keep it that way (a browser test checks).
 - `core.js`: the logic (plan rules, countdown, computer detection, plan links). No browser APIs,
   so the unit tests load it in Node.
-- `app.js`: the questions and the plan on the page. `styles.css`: the look (safety-sign colours:
-  green is the way out, yellow is the deadline, red is stop).
+- `app.js`: the questions and the plan on the page. `styles.css`: the look, which is deliberately
+  different from Done With To Do: a plan written out on squared notebook paper (ballpoint blue,
+  red margin line, yellow highlighter on the deadline, red pen circle round the days left), in
+  Atkinson Hyperlegible Next for older and low-vision readers. Its zero is slashed by design.
 
 ## Rules
 - No build step, no dependencies, plain browser JavaScript. No inline scripts or styles (the CSP blocks them).
